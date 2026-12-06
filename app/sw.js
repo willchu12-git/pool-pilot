@@ -1,7 +1,7 @@
 /* Pool Pilot service worker: cache the shell, never cache the pool data.
    Readings are fetched live from the private repo (or served from localStorage
    when offline), so they never land in the HTTP cache. */
-const SHELL = "poolpilot-shell-2026-12-06-0220";
+const SHELL = "poolpilot-shell-2026-12-06-1953";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function(e){

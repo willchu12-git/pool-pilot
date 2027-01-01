@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01",
+  "today": "2027-01-01",
   "title": "Pool Pilot",
   "pool": {
     "gallons": 18000,
@@ -102,8 +102,8 @@
     "The pump must be RUNNING before anything goes in, and keep running afterwards, so a dose disperses instead of sitting in one corner."
   ],
   "checklist": {
-    "date": "2026-12-31",
-    "generated_at": "2026-12-31T19:32:42",
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T06:56:59",
     "closed": true,
     "reading": null,
     "reading_age_days": null,
@@ -138,10 +138,10 @@
       "boric_acid_lb_per_10ppm": 8.6
     },
     "headline": "Closed for the season.",
-    "summary": "Closed 2026-10-02, 90 days ago. Nothing to dose and nothing to test — the ICO is out of the water, so there are no readings to be had. Everything from closing is on the Season tab, and it will be waiting when you open.",
+    "summary": "Closed 2026-10-02, 91 days ago. Nothing to dose and nothing to test — the ICO is out of the water, so there are no readings to be had. Everything from closing is on the Season tab, and it will be waiting when you open.",
     "source": "closed",
     "basis": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "closed": true,
       "closed_at": "2026-10-02",
       "reading_id": null,
@@ -295,7 +295,7 @@
     {
       "key": "added_acid",
       "label": "Acid",
-      "days": 95,
+      "days": 96,
       "date": "2026-09-27",
       "amount": 25.0,
       "unit": "fl oz",
@@ -306,7 +306,7 @@
     {
       "key": "backwashed_filter",
       "label": "Backwash",
-      "days": 95,
+      "days": 96,
       "date": "2026-09-27",
       "amount": null,
       "unit": "",
@@ -317,7 +317,7 @@
     {
       "key": "emptied_skimmer",
       "label": "Skimmer",
-      "days": 95,
+      "days": 96,
       "date": "2026-09-27",
       "amount": null,
       "unit": "",
@@ -1524,83 +1524,14 @@
     }
   ],
   "trends": {
-    "from": "2026-10-02",
-    "to": "2026-12-31",
+    "from": "2026-10-03",
+    "to": "2027-01-01",
     "days": 90,
-    "series": [
-      {
-        "key": "ph",
-        "label": "pH",
-        "unit": "",
-        "low": 7.6,
-        "high": 7.8,
-        "points": [
-          {
-            "date": "2026-10-02",
-            "at": "2026-10-02T04:51:08",
-            "v": 7.78
-          }
-        ],
-        "min": 7.78,
-        "max": 7.78,
-        "latest": 7.78
-      },
-      {
-        "key": "orp_mv",
-        "label": "ORP",
-        "unit": "mV",
-        "low": 600,
-        "high": null,
-        "points": [
-          {
-            "date": "2026-10-02",
-            "at": "2026-10-02T04:51:08",
-            "v": 378.0
-          }
-        ],
-        "min": 378.0,
-        "max": 378.0,
-        "latest": 378.0
-      },
-      {
-        "key": "salt_ppm",
-        "label": "Salt",
-        "unit": "ppm",
-        "low": 2800,
-        "high": 3200,
-        "points": [
-          {
-            "date": "2026-10-02",
-            "at": "2026-10-02T04:51:08",
-            "v": 987.0
-          }
-        ],
-        "min": 987.0,
-        "max": 987.0,
-        "latest": 987.0
-      },
-      {
-        "key": "water_temp_f",
-        "label": "Water temp",
-        "unit": "°F",
-        "low": null,
-        "high": null,
-        "points": [
-          {
-            "date": "2026-10-02",
-            "at": "2026-10-02T04:51:08",
-            "v": 67.28
-          }
-        ],
-        "min": 67.28,
-        "max": 67.28,
-        "latest": 67.28
-      }
-    ],
-    "n_readings": 1
+    "series": [],
+    "n_readings": 0
   },
   "opening": {
-    "year": 2026,
+    "year": 2027,
     "steps": [
       {
         "id": "physical_prep",
@@ -1671,7 +1602,7 @@
   },
   "opening_brief": {
     "closed_at": "2026-10-02",
-    "days_closed": 90,
+    "days_closed": 91,
     "cover": "mesh safety cover",
     "dilution_risk": "high",
     "expect": [
@@ -1683,65 +1614,47 @@
     "notes": [
       "Lines were blown and plugged, so the plugs have to come out before the pump is primed."
     ],
-    "headline": "Closed 2026-10-02, 90 days ago."
+    "headline": "Closed 2026-10-02, 91 days ago."
   },
   "analysis": {
-    "today": "2026-12-31",
+    "today": "2027-01-01",
     "window_days": 90,
     "drift": {
       "ph": {
         "key": "ph",
-        "n": 1,
+        "n": 0,
         "span_days": 0,
-        "first": [
-          "2026-10-02",
-          7.78
-        ],
-        "last": [
-          "2026-10-02",
-          7.78
-        ],
+        "first": null,
+        "last": null,
         "enough": false,
         "per_week": null,
         "per_month": null,
         "r2": null,
-        "note": "Only 1 reading(s) over 0 day(s) -- not enough to call a trend yet."
+        "note": "Only 0 reading(s) over 0 day(s) -- not enough to call a trend yet."
       },
       "orp_mv": {
         "key": "orp_mv",
-        "n": 1,
+        "n": 0,
         "span_days": 0,
-        "first": [
-          "2026-10-02",
-          378.0
-        ],
-        "last": [
-          "2026-10-02",
-          378.0
-        ],
+        "first": null,
+        "last": null,
         "enough": false,
         "per_week": null,
         "per_month": null,
         "r2": null,
-        "note": "Only 1 reading(s) over 0 day(s) -- not enough to call a trend yet."
+        "note": "Only 0 reading(s) over 0 day(s) -- not enough to call a trend yet."
       },
       "salt_ppm": {
         "key": "salt_ppm",
-        "n": 1,
+        "n": 0,
         "span_days": 0,
-        "first": [
-          "2026-10-02",
-          987.0
-        ],
-        "last": [
-          "2026-10-02",
-          987.0
-        ],
+        "first": null,
+        "last": null,
         "enough": false,
         "per_week": null,
         "per_month": null,
         "r2": null,
-        "note": "Only 1 reading(s) over 0 day(s) -- not enough to call a trend yet."
+        "note": "Only 0 reading(s) over 0 day(s) -- not enough to call a trend yet."
       },
       "cya_ppm": {
         "key": "cya_ppm",
@@ -1769,21 +1682,15 @@
       },
       "water_temp_f": {
         "key": "water_temp_f",
-        "n": 1,
+        "n": 0,
         "span_days": 0,
-        "first": [
-          "2026-10-02",
-          67.28
-        ],
-        "last": [
-          "2026-10-02",
-          67.28
-        ],
+        "first": null,
+        "last": null,
         "enough": false,
         "per_week": null,
         "per_month": null,
         "r2": null,
-        "note": "Only 1 reading(s) over 0 day(s) -- not enough to call a trend yet."
+        "note": "Only 0 reading(s) over 0 day(s) -- not enough to call a trend yet."
       }
     },
     "acid_demand": {
@@ -1799,7 +1706,7 @@
         "key": "borates",
         "title": "Borates",
         "verdict": "unknown",
-        "because": "Not enough history yet. Only 1 reading(s) over 0 day(s) -- not enough to call a trend yet. Log your acid doses and give it a month of readings, and this can be answered from your own pool rather than from generalities.",
+        "because": "Not enough history yet. Only 0 reading(s) over 0 day(s) -- not enough to call a trend yet. Log your acid doses and give it a month of readings, and this can be answered from your own pool rather than from generalities.",
         "confidence": "none",
         "dose": {
           "lb": 42.9,
@@ -1838,7 +1745,7 @@
     "closed": true,
     "closed_at": "2026-10-02",
     "opened_at": null,
-    "days_closed": 90,
+    "days_closed": 91,
     "closing_water": {
       "ph": 7.78,
       "orp_mv": 378.0,
@@ -2778,7 +2685,7 @@
   },
   "disclaimer": "Every dose here is an estimate from your pool's volume and one measurement. Add, circulate, retest -- never dose twice against the same reading. Chemicals are handled at your own risk; when a number looks wrong, trust the water and retest before you trust this app.",
   "basis": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "closed": true,
     "closed_at": "2026-10-02",
     "reading_id": null,
